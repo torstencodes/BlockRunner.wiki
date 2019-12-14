@@ -11,7 +11,7 @@ I had a finite state machine that contained two playing states, one that was day
 Using the same counter I had for the day/night cycle I had the game increase the speed at which the obstacles were moving every 30 seconds. The speed would then reach maximum speed to keep the game playable.
 
 ## Score Counter 
-I once again used the seconds counter to keep track of the player score and display it using the seven-segment display. By default, the counter kept track of the time of the current run and then if the score was higher than the current high score it would then update the value of the high score. The player could then switch between displaying the high score and current score by switching switch 0.
+I once again used the seconds counter to keep track of the player score and display it using the seven-segment display. By default, the counter kept track of the time on the current run. If the score was higher than the current high score it would then update the value of the high score. The player could then switch between displaying the high score and current score with a switch to toggle between them.
 
 ## Random Generation 
 I had a 4-bit bus of blocks that I sent to the VGA and a maximum of three blocks could be displayed on the screen at once. Whenever a block moved off of the screen I then had a set of pre-defined parameters for blocks that I stored in a finite state machine which the game would randomly cycle through. So, once the block was back on the screen it would change and therefore create a pseudo-random sequence of blocks that the player would dodge.
