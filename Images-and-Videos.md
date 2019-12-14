@@ -8,4 +8,3 @@
 ![](https://imgur.com/ovm8zYi)
 
 # Losing screen
-![](https://imgur.com/BqHdds5)
