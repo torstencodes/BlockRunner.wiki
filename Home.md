@@ -41,13 +41,10 @@ It was quite simple on the Cyclone II, I had created wire objects which had x an
   * This state was triggered only when a collision was detected displayed "oof" indicating the player has lost.
   * The player could then hit a button to go back to the menu and play another round
 
-
-
-
 # Known Issues and Future Implementations
 So far, the known issues in the game are that sometimes the player can clip through the ground although he will return to his proper position and does not actually break the game. Also on rare instances, there are times the game will come to a complete halt and it needs to be reset. 
 
-Lastly, my biggest hurdle was trying to get the random number generator to work with the linear feedback shift register. I ran into an issue where my register did not return unique enough values to be viable so I decided to make an infinite looping finite-state machine that would select a state containing block parameters depending on the clock. 
+Lastly, my biggest hurdle was trying to get the random number generator to work with the linear feedback shift register. I ran into an issue where my register did not return unique enough values to be viable so I decided to make an infinite looping finite-state machine that would select a state containing block parameters depending on the clock and when a block was off the screen.  
 
 ## Future Implementations
 * Add sprites to player models and cacti for better graphics
