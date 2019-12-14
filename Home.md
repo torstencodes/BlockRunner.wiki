@@ -25,7 +25,7 @@ The objective is just like that of the Google Chrome dino runner, dodge as many 
 ## VGA Module
 I used [this article](https://timetoexplore.net/blog/arty-fpga-vga-verilog-01 ) to help decipher how to control the VGA, I only had to change the timing to make it work on the Altera Cyclone II.
 ## How to use the VGA
-It was quite simple on the Cyclone II, I had created wire objects which had x and y constraints of how to draw each of the rectangles. I then assigned each rectangle 4-bit color values that changed depending on which state the game was in. 
+It was quite simple on the Cyclone II, I had created wire objects which had x and y constraints of how to draw each of the rectangles. The (0,0) position was in the top left corner of the monitor with positive x going to the right and positive y going to the bottom of the screen. I then assigned each rectangle 4-bit color values that changed depending on which state the game was in. 
 
 
 ## State Descriptions
