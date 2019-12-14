@@ -52,3 +52,6 @@ Lastly, my biggest hurdle was trying to get the random number generator to work 
 * Getting the random number generator to work with the linear feedback shift register
 * Change the jump height depending on how long the button is pressed
 
+## Citations
+I used the following article in order to assist with configuring the VGA https://timetoexplore.net/blog/arty-fpga-vga-verilog-01 
+
