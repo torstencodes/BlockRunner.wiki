@@ -15,14 +15,14 @@ It was quite simple on the Cyclone II, I had created wire objects which had x an
 * __Menu__
   * The menu would wait for player input to start the game and would reset all the counters, clouds, and the day/night cycle.
 * __Playing Day__ 
-  * This would be the initial state where the player is dodging blocks and initializes all the counters to start running the game.
+  * This is the initial state of playing where the player is dodging blocks and initializes all the counters to start running the game.
   * Once twenty seconds passed a toggle would switch and then send the game to the night state.
 * __Playing Night__
-  * This state was very similar to the day state but instead changed the background, darkened the colors, and displayed stars in the sky. 
+  * This state was very similar to the day state but instead changed the background, darkened the colors, and displayed stars in the sky and seamlessly switched the current blocks and player to this state. 
 * __Lose__
   * When in the lose-state the current score would be compared to the high score and then update the high score if need be.
-  * This state was triggered only when a collision was detected displayed "oof" indicating the player has lost.
-  * The player could then hit a button to go back to the menu and play another round
+  * This state was triggered only when a collision was detected and displayed "oof" indicating the player has lost.
+  * The player could then hit a button to go back to the menu and play another round.
 
 
 # Known Issues and Future Implementations
