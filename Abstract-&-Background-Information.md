@@ -1,4 +1,4 @@
-Welcome to the BlockRunner wiki!
+# Welcome to the BlockRunner wiki!
 
 For this project, I set out to recreate the dino runner game that is built in the Google Chrome browser. The project was built in Verilog HDL using an Altera Cyclone II board with Quartus version 13.0sp1 driving the board. Currently, the game contains the fundamentals of the original but instead of being a dinosaur, the player is a block that is trying to dodge the other oncoming blocks as they speed up over time. 
 
