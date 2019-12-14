@@ -11,7 +11,4 @@ I was then going to send the output from that LFSR to a finite state machine to 
 Unfortunately, since the output from my LFSR was not delivering quality outputs, I had to settle with just a constantly cycling finite state machine that I would draw values from whenever a block was off the screen. This did achieve the effect of randomness that I was seeking but in future implementations, I would definitely try to debug the LFSR for a better randomized algorithm. 
 
 # Movement
-
-## Movement of blocks and clouds
-
-## Movement of the player
+As previously mentioned above, I used counters to determine when to move blocks. I did so by simply adding or subtracting to a register that was holding the current x-position of either the block or cloud. Likewise, I did the same for the player block but instead, I held the player blocks x-position fixed and just adjusted the y-position for jumping. For crouching, I had adjusted both the player's height value and y-position. All these movements were tweaked by adjusting the counters for when the respective x and y positions were incremented. In the future, I believe that some of these counters could've definitely been adjusted to make things such as the cloud movement and speed increase of the blocks smoother. 
