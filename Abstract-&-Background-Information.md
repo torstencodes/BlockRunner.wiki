@@ -24,8 +24,6 @@ It was quite simple on the Cyclone II, I had created wire objects which had x an
   * This state was triggered only when a collision was detected displayed "oof" indicating the player has lost.
   * The player could then hit a button to go back to the menu and play another round
 
-# Technical Description
-
 
 # Known Issues and Future Implementations
 So far, the known issues in the game are that sometimes the player can clip through the ground although he will return to his proper position and does not actually break the game. Also on rare instances, there are times the game will come to a complete halt and it needs to be reset. 
@@ -39,6 +37,7 @@ Lastly, my biggest hurdle was trying to get the random number generator to work 
 * Change the jump height depending on how long the button is pressed
 
 # Conclusions 
+I was pretty happy with how the project turned out, I found that generating randomness was by far the hardest part to implement into the game. Although I was able to implement mostly all the fundamental features I had wished for but if I had more time there is definitely room to improve upon this project. 
 
 ## Citations
 I used the following article in order to assist with configuring the VGA https://timetoexplore.net/blog/arty-fpga-vga-verilog-01 
